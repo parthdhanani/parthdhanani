@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232" role="img" aria-labelledby="title">
+<title id="title">The course factory. Write the storyboard, check the package, trace the results.</title>
+<style>
+text{font: bold 20px monospace;fill:#132e31;letter-spacing:2px;text-anchor:middle}
+@media (prefers-reduced-motion:no-preference){
+.belt{animation:move 1.6s linear infinite}
+.wheel{animation:spin 12s linear infinite;transform-origin:480px 98px}
+.pulse{animation:show 4s ease-in-out infinite}
+@keyframes move{to{stroke-dashoffset:-48}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes show{0%,100%{stroke-dashoffset:0}50%,65%{stroke-dashoffset:112}}
+}
+</style>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#c5c5ae"/></pattern>
+<g id="bolt" stroke="#132e31" stroke-width="2"><circle r="6" fill="none"/><path d="M-4 4L4 -4"/></g>
+</defs>
+<rect width="960" height="232" rx="16" fill="#f6f1df"/>
+<rect x="24" y="24" width="912" height="144" fill="url(#grid)"/>
+<use href="#bolt" x="24" y="24"/><use href="#bolt" x="936" y="24"/><use href="#bolt" x="24" y="208"/><use href="#bolt" x="936" y="208"/>
+<g stroke="#132e31" stroke-width="4" fill="#f6f1df" stroke-linejoin="round">
+<rect x="62" y="78" width="836" height="40" rx="20" fill="#132e31"/>
+<path class="belt" d="M78 98H882" stroke="#f6f1df" stroke-width="7" stroke-dasharray="12 12"/>
+<path d="M308 66l32 32-32 32" fill="none" stroke="#f15735" stroke-width="12"/>
+<path d="M618 66l32 32-32 32" fill="none" stroke="#f15735" stroke-width="12"/>
+<rect x="106" y="50" width="106" height="112" rx="5" fill="#132e31"/>
+<rect x="116" y="40" width="106" height="112" rx="5" fill="#f15735"/>
+<path d="M126 142V30H204L232 58V142Z"/><path d="M204 30V58H232" fill="#ffc445"/>
+<circle cx="160" cy="66" r="18" fill="#ffc445" stroke="none"/><path d="M155 57V75L169 66Z" fill="#132e31" stroke="none"/>
+<path d="M144 99H214M144 115H191" stroke-width="7"/>
+<circle cx="480" cy="98" r="69" fill="#132e31"/>
+<g class="wheel"><circle cx="480" cy="98" r="58" stroke="#ffbf36" stroke-width="14" stroke-dasharray="5.06 10.125" fill="none"/></g>
+<circle cx="480" cy="98" r="44" fill="#ffbf36"/>
+<path d="M455 98l17 17 33-36" fill="none" stroke-width="11"/>
+<rect x="701" y="38" width="164" height="124" rx="16" fill="#132e31"/>
+<rect x="695" y="31" width="164" height="124" rx="16" fill="#49a68f"/>
+<rect x="708" y="44" width="138" height="81" rx="8" fill="#132e31"/>
+<path class="pulse" d="M717 87h27l10-19 17 39 18-52 13 32h35" fill="none" stroke="#ffce54" stroke-width="5" stroke-dasharray="230 230"/>
+<circle cx="721" cy="140" r="6" fill="#ffce54"/><path d="M792 140H838"/>
+</g>
+<text x="170" y="206">01 WRITE</text><text x="480" y="206">02 CHECK</text><text x="780" y="206">03 TRACE</text>
+</svg>
